@@ -1,5 +1,5 @@
 ## Combobox/Autocomplete Component Integration Plan
-Overview
+# Overview
 For the development of the new combobox/autocomplete component, we will leverage an existing mockup shared by a community member on the Chakra UI platform. This mockup provides a solid foundation for the design and functionality, allowing us to ensure consistency with Chakra UI’s design principles. The following outlines both the development and technical integration plan.
 
 Approach
@@ -16,7 +16,7 @@ Async Data Loading: Supporting asynchronous fetching of options from external da
 Chakra UI’s theming system will be leveraged to ensure customizable styling and alignment with existing components.
 Technical Integration:
 
-Component Structure:
+# Component Structure:
 We will create a new folder within the @chakra-ui/react package structure (e.g., src/components/combobox).
 The main component will be split into a base Combobox component and reusable Option components.
 Custom hooks, such as useCombobox, will be implemented to manage internal state and behaviors (e.g., dropdown visibility, keyboard interactions).
@@ -34,7 +34,7 @@ Performance tests for async data loading will be conducted, ensuring the compone
 ## Status Indicator Component Integration Plan
 <img width="244" alt="Zrzut ekranu 2024-10-24 o 08 41 34" src="https://github.com/user-attachments/assets/bfb71dd8-f79a-441b-9060-86778d3944bb">
 
-Overview
+# Overview
 We plan to develop a Status Indicator component using an existing mockup shared by a community member. This mockup outlines the key functionalities and visual elements of the component, ensuring it aligns with Chakra UI’s design standards. Below is the technical plan for integrating this component into the Chakra UI codebase.
 
 Approach
@@ -50,7 +50,7 @@ Icons and Labels: Option to include icons and text labels for status representat
 Customizability: The component will be fully customizable via Chakra UI's theming system, allowing users to adjust colors, sizes, and status iconography.
 Technical Integration:
 
-Component Structure:
+# Component Structure:
 The Status Indicator will be implemented inside the @chakra-ui/react package in a new folder (e.g., src/components/status-indicator).
 The core component will expose props such as status, icon, and label for customization.
 Styling will be handled using Chakra's useStyleConfig hook, allowing users to extend and customize the component via the theme.
