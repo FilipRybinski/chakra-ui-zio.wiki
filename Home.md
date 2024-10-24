@@ -1,4 +1,4 @@
-ombobox/Autocomplete Component Integration Plan
+Combobox/Autocomplete Component Integration Plan
 Overview
 For the development of the new combobox/autocomplete component, we will leverage an existing mockup that has been shared by a community member on the Chakra UI platform. This mockup provides a strong foundation for both the design and functionality of the component, ensuring alignment with Chakra UI’s design principles.
 
