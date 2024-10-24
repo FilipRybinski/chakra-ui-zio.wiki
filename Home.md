@@ -1,4 +1,4 @@
-Combobox/Autocomplete Component Integration Plan
+##Combobox/Autocomplete Component Integration Plan
 Overview
 For the development of the new combobox/autocomplete component, we will leverage an existing mockup shared by a community member on the Chakra UI platform. This mockup provides a solid foundation for the design and functionality, allowing us to ensure consistency with Chakra UI’s design principles. The following outlines both the development and technical integration plan.
 
@@ -29,7 +29,11 @@ Integration Testing:
 We will write unit tests using Chakra UI’s testing framework to ensure all features of the combobox work as expected.
 Integration tests will be added to validate that the component interacts correctly with other form-related components (e.g., Input, Select).
 Performance tests for async data loading will be conducted, ensuring the component scales with large datasets.
-Status Indicator Component Integration Plan
+
+
+##Status Indicator Component Integration Plan
+<img width="244" alt="Zrzut ekranu 2024-10-24 o 08 41 34" src="https://github.com/user-attachments/assets/bfb71dd8-f79a-441b-9060-86778d3944bb">
+
 Overview
 We plan to develop a Status Indicator component using an existing mockup shared by a community member. This mockup outlines the key functionalities and visual elements of the component, ensuring it aligns with Chakra UI’s design standards. Below is the technical plan for integrating this component into the Chakra UI codebase.
 
@@ -59,7 +63,6 @@ Integration Testing:
 Unit tests will be implemented to verify all the defined status variants, as well as the correct application of theme-based customizations.
 Integration tests will be added to ensure the component behaves as expected when used within larger Chakra UI setups, such as Alert or Card components.
 We will also add visual regression tests to ensure any UI changes or updates do not inadvertently alter the design of the Status Indicator.
-<img width="244" alt="Zrzut ekranu 2024-10-24 o 08 41 34" src="https://github.com/user-attachments/assets/2772e0db-b653-4199-8c6f-ca4308cf2e8c">
 
 
 
