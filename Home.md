@@ -59,3 +59,8 @@ Integration Testing:
 Unit tests will be implemented to verify all the defined status variants, as well as the correct application of theme-based customizations.
 Integration tests will be added to ensure the component behaves as expected when used within larger Chakra UI setups, such as Alert or Card components.
 We will also add visual regression tests to ensure any UI changes or updates do not inadvertently alter the design of the Status Indicator.
+<img width="244" alt="Zrzut ekranu 2024-10-24 o 08 41 34" src="https://github.com/user-attachments/assets/2772e0db-b653-4199-8c6f-ca4308cf2e8c">
+
+
+
+
