@@ -1,4 +1,5 @@
 ## Combobox/Autocomplete Component Integration Plan
+<img width="348" alt="Zrzut ekranu 2024-10-24 o 08 44 47" src="https://github.com/user-attachments/assets/1d4252d1-a4c8-4fd0-827f-67d0f14ee4f6">
 # Overview
 For the development of the new combobox/autocomplete component, we will leverage an existing mockup shared by a community member on the Chakra UI platform. This mockup provides a solid foundation for the design and functionality, allowing us to ensure consistency with Chakra UI’s design principles. The following outlines both the development and technical integration plan.
 
